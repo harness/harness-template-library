@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v2.11.1] - 2026-12-09
+
+- UPDATE: Dashboards 3.0 examples dashboards.json schema version from 1.15.0 to 1.19.0
+- UPDATE: Dashboards 3.0 README files to reference schema version 1.19.0
+- UPDATE: Artifact Lifecycle 360 dashboard layout with taller header and description text widgets
+
 ## [v2.11.0] - 2026-11-19
 
 - ADD: Dashboards 3.0 examples with importable dashboards.json and README for CI, CD, STO, IaCM, AR, and SCS modules
