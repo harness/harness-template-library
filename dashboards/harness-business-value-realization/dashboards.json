@@ -1,5 +1,5 @@
 {
-  "$schema": "https://schemas.harness.io/dashboard/v1.15.0/schema/dashboard.schema.json",
+  "$schema": "https://schemas.harness.io/dashboard/v1.19.0/schema/dashboard.schema.json",
   "type": "dashboard-container",
   "title": "Harness Business Value Realization (BVR)",
   "subtitle": "Executive QBR view of the value Harness delivers across CI, CD and STO: adoption, velocity, delivery performance, security posture and estimated ROI.",
@@ -3315,7 +3315,7 @@
       }
     ]
   },
-  "schemaVersion": "1.15.0",
+  "schemaVersion": "1.19.0",
   "dashboardFilters": [
     {
       "name": "Organization",

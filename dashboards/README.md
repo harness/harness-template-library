@@ -2,7 +2,7 @@
 
 Example dashboards for Dashboards 3.0. Each folder has a `dashboards.json` you can import from the product, and a `README.md` that explains who the dashboard is for, what it shows, and how to read the numbers.
 
-The JSON is the dashboard document: title, date range, filters, layout, and queries. Schema version is `1.15.0`. The file has no dashboard id and no widget ids. The product assigns those on import.
+The JSON is the dashboard document: title, date range, filters, layout, and queries. Schema version is `1.19.0`. The file has no dashboard id and no widget ids. The product assigns those on import.
 
 [`try-import.json`](try-import.json) is the smallest example: one metric, CI builds over the last 7 days. Import that first. If it opens, import any `dashboards.json` the same way.
 

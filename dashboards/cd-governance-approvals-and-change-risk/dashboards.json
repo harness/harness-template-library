@@ -1,5 +1,5 @@
 {
-  "$schema": "https://schemas.harness.io/dashboard/v1.15.0/schema/dashboard.schema.json",
+  "$schema": "https://schemas.harness.io/dashboard/v1.19.0/schema/dashboard.schema.json",
   "type": "dashboard-container",
   "title": "CD Governance, Approvals & Change Risk",
   "subtitle": "Change-management view of continuous delivery: approval gates and wait times, change timing, failed/aborted changes and rollbacks, and who initiates changes with which runtime inputs.",
@@ -2031,7 +2031,7 @@
       }
     ]
   },
-  "schemaVersion": "1.15.0",
+  "schemaVersion": "1.19.0",
   "dashboardFilters": [
     {
       "name": "Project",

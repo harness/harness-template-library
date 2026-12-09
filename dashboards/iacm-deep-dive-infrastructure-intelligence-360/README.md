@@ -152,6 +152,6 @@ Workspace counts are workspaces alive at the end of the window. A stale workspac
 
 ## Example file
 
-Import [`dashboards.json`](dashboards.json) from Dashboards. It is a Dashboards 3.0 document at schema `1.15.0`
+Import [`dashboards.json`](dashboards.json) from Dashboards. It is a Dashboards 3.0 document at schema `1.19.0`
 
 [Back to the examples](../README.md)

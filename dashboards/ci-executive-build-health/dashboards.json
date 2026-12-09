@@ -1,5 +1,5 @@
 {
-  "$schema": "https://schemas.harness.io/dashboard/v1.15.0/schema/dashboard.schema.json",
+  "$schema": "https://schemas.harness.io/dashboard/v1.19.0/schema/dashboard.schema.json",
   "type": "dashboard-container",
   "title": "CI Executive Build Health",
   "subtitle": "Leadership view of CI build volume, success rate, build speed and engineering time spent in CI, with period-over-period comparison.",
@@ -1523,7 +1523,7 @@
       }
     ]
   },
-  "schemaVersion": "1.15.0",
+  "schemaVersion": "1.19.0",
   "dashboardFilters": [
     {
       "name": "Project",

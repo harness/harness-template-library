@@ -1,5 +1,5 @@
 {
-  "$schema": "https://schemas.harness.io/dashboard/v1.15.0/schema/dashboard.schema.json",
+  "$schema": "https://schemas.harness.io/dashboard/v1.19.0/schema/dashboard.schema.json",
   "type": "dashboard-container",
   "title": "CI Developer Productivity & Build Performance",
   "subtitle": "Engineering-manager view of build speed, slow pipelines, busy repositories and branches, who triggers builds and how the build infrastructure performs.",
@@ -1488,7 +1488,7 @@
       }
     ]
   },
-  "schemaVersion": "1.15.0",
+  "schemaVersion": "1.19.0",
   "dashboardFilters": [
     {
       "name": "Project",

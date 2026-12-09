@@ -1,5 +1,5 @@
 {
-  "$schema": "https://schemas.harness.io/dashboard/v1.15.0/schema/dashboard.schema.json",
+  "$schema": "https://schemas.harness.io/dashboard/v1.19.0/schema/dashboard.schema.json",
   "type": "dashboard-container",
   "title": "CD Executive Delivery & DORA Overview",
   "subtitle": "DORA metrics for continuous delivery: deployment frequency, change failure rate, lead time and time to restore, with delivery trends and a per-service scorecard.",
@@ -1835,7 +1835,7 @@
       }
     ]
   },
-  "schemaVersion": "1.15.0",
+  "schemaVersion": "1.19.0",
   "dashboardFilters": [
     {
       "name": "Project",

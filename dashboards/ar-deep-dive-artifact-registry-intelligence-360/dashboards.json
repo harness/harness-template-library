@@ -1,5 +1,5 @@
 {
-  "$schema": "https://schemas.harness.io/dashboard/v1.15.0/schema/dashboard.schema.json",
+  "$schema": "https://schemas.harness.io/dashboard/v1.19.0/schema/dashboard.schema.json",
   "type": "dashboard-container",
   "title": "AR Deep Dive: Artifact Registry Intelligence 360",
   "subtitle": "360-degree deep dive into Harness Artifact Registry activity: push/pull traffic, registries, packages and versions, principals and client IPs, dependency-firewall posture, registry change audit, and supply-chain correlation of AR-hosted digests with SCS SBOM/vulnerability data and CD deployments.",
@@ -8812,7 +8812,7 @@
       }
     ]
   },
-  "schemaVersion": "1.15.0",
+  "schemaVersion": "1.19.0",
   "dashboardFilters": [
     {
       "name": "Organization",

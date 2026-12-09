@@ -1,5 +1,5 @@
 {
-  "$schema": "https://schemas.harness.io/dashboard/v1.15.0/schema/dashboard.schema.json",
+  "$schema": "https://schemas.harness.io/dashboard/v1.19.0/schema/dashboard.schema.json",
   "type": "dashboard-container",
   "title": "CI Deep Dive: Build Intelligence 360",
   "subtitle": "Everything CI in one place: throughput, duration percentiles and outliers, failure forensics, flaky pipelines and MTTR, repositories/branches/commits, developers and triggers, build infrastructure and cost proxies, pipeline and template inventory, and security scans / policy evaluations correlated to CI executions.",
@@ -8938,7 +8938,7 @@
       }
     ]
   },
-  "schemaVersion": "1.15.0",
+  "schemaVersion": "1.19.0",
   "dashboardFilters": [
     {
       "name": "Organization",

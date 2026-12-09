@@ -1,5 +1,5 @@
 {
-  "$schema": "https://schemas.harness.io/dashboard/v1.15.0/schema/dashboard.schema.json",
+  "$schema": "https://schemas.harness.io/dashboard/v1.19.0/schema/dashboard.schema.json",
   "type": "dashboard-container",
   "title": "IaCM Deep Dive: Infrastructure Intelligence 360",
   "subtitle": "Everything Infrastructure-as-Code Management in one place: workspaces, resources, providers, modules, IaC executions (init/plan/apply/destroy/drift), Git sources, tags, policy-as-code and cross-view correlations.",
@@ -10394,7 +10394,7 @@
       }
     ]
   },
-  "schemaVersion": "1.15.0",
+  "schemaVersion": "1.19.0",
   "dashboardFilters": [
     {
       "name": "Organization",

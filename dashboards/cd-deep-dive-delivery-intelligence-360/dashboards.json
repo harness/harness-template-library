@@ -1,5 +1,5 @@
 {
-  "$schema": "https://schemas.harness.io/dashboard/v1.15.0/schema/dashboard.schema.json",
+  "$schema": "https://schemas.harness.io/dashboard/v1.19.0/schema/dashboard.schema.json",
   "type": "dashboard-container",
   "title": "CD Deep Dive: Delivery Intelligence 360",
   "subtitle": "Everything continuous delivery in one place: DORA, velocity, services, environments and infrastructure, reliability and rollbacks, approvals and OPA policy gates, change calendar and inventory hygiene, with cross-view correlations and drill-through to every execution.",
@@ -8951,7 +8951,7 @@
       }
     ]
   },
-  "schemaVersion": "1.15.0",
+  "schemaVersion": "1.19.0",
   "dashboardFilters": [
     {
       "name": "Organization",

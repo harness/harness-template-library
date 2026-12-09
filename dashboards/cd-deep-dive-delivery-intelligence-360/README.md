@@ -137,6 +137,6 @@ Change failure rate and time to restore use the same definitions as the CD execu
 
 ## Example file
 
-Import [`dashboards.json`](dashboards.json) from Dashboards. It is a Dashboards 3.0 document at schema `1.15.0`
+Import [`dashboards.json`](dashboards.json) from Dashboards. It is a Dashboards 3.0 document at schema `1.19.0`
 
 [Back to the examples](../README.md)

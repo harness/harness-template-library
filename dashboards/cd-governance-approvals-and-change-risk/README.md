@@ -65,6 +65,6 @@ Approval wait is the time from the approval step opening to the decision. Reject
 
 ## Example file
 
-Import [`dashboards.json`](dashboards.json) from Dashboards. It is a Dashboards 3.0 document at schema `1.15.0`
+Import [`dashboards.json`](dashboards.json) from Dashboards. It is a Dashboards 3.0 document at schema `1.19.0`
 
 [Back to the examples](../README.md)

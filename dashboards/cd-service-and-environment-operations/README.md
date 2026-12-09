@@ -62,6 +62,6 @@ The service-by-environment matrix is the operational map: one row per service an
 
 ## Example file
 
-Import [`dashboards.json`](dashboards.json) from Dashboards. It is a Dashboards 3.0 document at schema `1.15.0`
+Import [`dashboards.json`](dashboards.json) from Dashboards. It is a Dashboards 3.0 document at schema `1.19.0`
 
 [Back to the examples](../README.md)

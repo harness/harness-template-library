@@ -1,5 +1,5 @@
 {
-  "$schema": "https://schemas.harness.io/dashboard/v1.15.0/schema/dashboard.schema.json",
+  "$schema": "https://schemas.harness.io/dashboard/v1.19.0/schema/dashboard.schema.json",
   "type": "dashboard-container",
   "title": "Artifact Lifecycle 360: Build, Store, Scan, Attest, Deploy",
   "subtitle": "End-to-end artifact story across CI, Artifact Registry, Supply Chain Security, STO, Policy as Code and CD: how many artifacts were built, stored, scanned, attested and deployed, the conversion between stages, and the gaps (never scanned, never deployed, deployed without SBOM/signature, policy errors).",
@@ -18,7 +18,7 @@
         "x": 0,
         "y": 0,
         "w": 12,
-        "h": 1,
+        "h": 2,
         "widget": {
           "type": "text-widget-model",
           "text": "# Artifact Lifecycle 360: Build \u2192 Store \u2192 Scan \u2192 Attest \u2192 Deploy",
@@ -31,9 +31,9 @@
       {
         "type": "grid-item-layout",
         "x": 0,
-        "y": 1,
+        "y": 2,
         "w": 12,
-        "h": 3,
+        "h": 5,
         "widget": {
           "type": "text-widget-model",
           "text": "**What this shows:** every artifact's journey across CI (built), Artifact Registry (stored: uploads/pulls), Supply Chain Security (registered, SBOM, signing, provenance), STO (security scans) and Policy as Code (governance), ending in CD (deployed). **How stages are joined:** the pipeline *plan execution id* links CI, STO, OPA, CD and SCS creation/SBOM/scan executions; the image *digest* links SCS artifacts to STO scans (`sha256:` + fingerprint) and to AR Docker versions (version = `01` + digest); the image *name:tag* links SCS artifacts to CD deployments. Where no join exists, stage counts are shown side by side. **How to use:** Organization/Project/Pipeline apply to every module; Service/Environment narrow CD; Artifact Type narrows SCS; Registry narrows AR. Tabs go from the funnel to per-stage deep dives, risk gaps and per-artifact traceability. Execution IDs and artifact URLs are clickable.",
@@ -46,7 +46,7 @@
       {
         "type": "grid-item-layout",
         "x": 0,
-        "y": 4,
+        "y": 7,
         "w": 3,
         "h": 3,
         "widget": {
@@ -154,7 +154,7 @@
       {
         "type": "grid-item-layout",
         "x": 3,
-        "y": 4,
+        "y": 7,
         "w": 3,
         "h": 3,
         "widget": {
@@ -281,7 +281,7 @@
       {
         "type": "grid-item-layout",
         "x": 6,
-        "y": 4,
+        "y": 7,
         "w": 3,
         "h": 3,
         "widget": {
@@ -389,7 +389,7 @@
       {
         "type": "grid-item-layout",
         "x": 9,
-        "y": 4,
+        "y": 7,
         "w": 3,
         "h": 3,
         "widget": {
@@ -497,7 +497,7 @@
       {
         "type": "grid-item-layout",
         "x": 0,
-        "y": 7,
+        "y": 10,
         "w": 3,
         "h": 3,
         "widget": {
@@ -618,7 +618,7 @@
       {
         "type": "grid-item-layout",
         "x": 3,
-        "y": 7,
+        "y": 10,
         "w": 3,
         "h": 3,
         "widget": {
@@ -720,7 +720,7 @@
       {
         "type": "grid-item-layout",
         "x": 6,
-        "y": 7,
+        "y": 10,
         "w": 3,
         "h": 3,
         "widget": {
@@ -866,7 +866,7 @@
       {
         "type": "grid-item-layout",
         "x": 9,
-        "y": 7,
+        "y": 10,
         "w": 3,
         "h": 3,
         "widget": {
@@ -987,7 +987,7 @@
       {
         "type": "grid-item-layout",
         "x": 0,
-        "y": 10,
+        "y": 13,
         "w": 3,
         "h": 4,
         "widget": {
@@ -1102,7 +1102,7 @@
       {
         "type": "grid-item-layout",
         "x": 3,
-        "y": 10,
+        "y": 13,
         "w": 3,
         "h": 4,
         "widget": {
@@ -1217,7 +1217,7 @@
       {
         "type": "grid-item-layout",
         "x": 6,
-        "y": 10,
+        "y": 13,
         "w": 3,
         "h": 4,
         "widget": {
@@ -1351,7 +1351,7 @@
       {
         "type": "grid-item-layout",
         "x": 9,
-        "y": 10,
+        "y": 13,
         "w": 3,
         "h": 4,
         "widget": {
@@ -1466,9 +1466,9 @@
       {
         "type": "grid-item-layout",
         "x": 0,
-        "y": 14,
+        "y": 17,
         "w": 12,
-        "h": 40,
+        "h": 77,
         "widget": {
           "type": "tabs-widget-container",
           "variant": "underlined",
@@ -2156,7 +2156,7 @@
                     "x": 0,
                     "y": 22,
                     "w": 12,
-                    "h": 8,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "Lifecycle Funnel by Project",
@@ -2277,7 +2277,7 @@
                   {
                     "type": "grid-item-layout",
                     "x": 0,
-                    "y": 30,
+                    "y": 32,
                     "w": 12,
                     "h": 7,
                     "widget": {
@@ -2800,8 +2800,8 @@
                     "type": "grid-item-layout",
                     "x": 0,
                     "y": 8,
-                    "w": 6,
-                    "h": 8,
+                    "w": 12,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "Repos & Branches Never Scanned",
@@ -2914,9 +2914,9 @@
                   },
                   {
                     "type": "grid-item-layout",
-                    "x": 6,
-                    "y": 8,
-                    "w": 6,
+                    "x": 0,
+                    "y": 18,
+                    "w": 12,
                     "h": 8,
                     "widget": {
                       "type": "table-widget-model",
@@ -3021,9 +3021,9 @@
                   {
                     "type": "grid-item-layout",
                     "x": 0,
-                    "y": 16,
+                    "y": 26,
                     "w": 12,
-                    "h": 9,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "Scanned Builds \u2014 Drill-Through",
@@ -3597,7 +3597,7 @@
                     "x": 0,
                     "y": 11,
                     "w": 12,
-                    "h": 8,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "Package Consumption & Latency",
@@ -3717,9 +3717,9 @@
                   {
                     "type": "grid-item-layout",
                     "x": 0,
-                    "y": 19,
+                    "y": 21,
                     "w": 12,
-                    "h": 8,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "AR Versions \u2194 SCS Artifacts \u2194 CD Deployments",
@@ -4123,7 +4123,7 @@
                     "x": 0,
                     "y": 8,
                     "w": 12,
-                    "h": 8,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "Vulnerability Load per Artifact",
@@ -4288,9 +4288,9 @@
                   {
                     "type": "grid-item-layout",
                     "x": 0,
-                    "y": 16,
+                    "y": 18,
                     "w": 12,
-                    "h": 8,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "STO Scans in the Same Run as SCS Artifacts",
@@ -4484,7 +4484,7 @@
                   {
                     "type": "grid-item-layout",
                     "x": 0,
-                    "y": 24,
+                    "y": 28,
                     "w": 6,
                     "h": 7,
                     "widget": {
@@ -4637,7 +4637,7 @@
                   {
                     "type": "grid-item-layout",
                     "x": 6,
-                    "y": 24,
+                    "y": 28,
                     "w": 6,
                     "h": 7,
                     "widget": {
@@ -5276,7 +5276,7 @@
                     "x": 0,
                     "y": 19,
                     "w": 12,
-                    "h": 8,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "Policy Evaluations on Pipelines that Built or Deployed",
@@ -5550,9 +5550,9 @@
                   {
                     "type": "grid-item-layout",
                     "x": 0,
-                    "y": 27,
+                    "y": 29,
                     "w": 12,
-                    "h": 7,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "SCS Attestation Adoption by Project",
@@ -6412,7 +6412,7 @@
                     "x": 0,
                     "y": 19,
                     "w": 12,
-                    "h": 8,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "Artifact Versions Deployed",
@@ -6742,7 +6742,7 @@
                     "x": 0,
                     "y": 0,
                     "w": 12,
-                    "h": 2,
+                    "h": 3,
                     "widget": {
                       "type": "text-widget-model",
                       "text": "### Risk gaps \u2014 artifacts and runs that skipped a lifecycle control. Each table is an action list; click execution IDs or URLs to remediate.",
@@ -6755,7 +6755,7 @@
                   {
                     "type": "grid-item-layout",
                     "x": 0,
-                    "y": 2,
+                    "y": 3,
                     "w": 4,
                     "h": 3,
                     "widget": {
@@ -6895,7 +6895,7 @@
                   {
                     "type": "grid-item-layout",
                     "x": 4,
-                    "y": 2,
+                    "y": 3,
                     "w": 4,
                     "h": 3,
                     "widget": {
@@ -7016,7 +7016,7 @@
                   {
                     "type": "grid-item-layout",
                     "x": 8,
-                    "y": 2,
+                    "y": 3,
                     "w": 4,
                     "h": 3,
                     "widget": {
@@ -7118,9 +7118,9 @@
                   {
                     "type": "grid-item-layout",
                     "x": 0,
-                    "y": 5,
+                    "y": 6,
                     "w": 12,
-                    "h": 7,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "Deployed Artifacts \u2014 Vulnerability Exposure",
@@ -7310,9 +7310,9 @@
                   {
                     "type": "grid-item-layout",
                     "x": 0,
-                    "y": 12,
+                    "y": 16,
                     "w": 12,
-                    "h": 8,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "Deployed Without SBOM or Signature",
@@ -7489,9 +7489,9 @@
                   {
                     "type": "grid-item-layout",
                     "x": 0,
-                    "y": 20,
+                    "y": 26,
                     "w": 12,
-                    "h": 10,
+                    "h": 22,
                     "widget": {
                       "type": "panel-container",
                       "title": "Shelfware \u2014 built or stored but never deployed",
@@ -7506,8 +7506,8 @@
                             "type": "grid-item-layout",
                             "x": 0,
                             "y": 0,
-                            "w": 6,
-                            "h": 8,
+                            "w": 12,
+                            "h": 10,
                             "widget": {
                               "type": "table-widget-model",
                               "title": "Built / Registered but Never Deployed",
@@ -7652,10 +7652,10 @@
                           },
                           {
                             "type": "grid-item-layout",
-                            "x": 6,
-                            "y": 0,
-                            "w": 6,
-                            "h": 8,
+                            "x": 0,
+                            "y": 10,
+                            "w": 12,
+                            "h": 10,
                             "widget": {
                               "type": "table-widget-model",
                               "title": "Uploaded to AR but Never Deployed",
@@ -7774,9 +7774,9 @@
                   {
                     "type": "grid-item-layout",
                     "x": 0,
-                    "y": 30,
-                    "w": 6,
-                    "h": 8,
+                    "y": 48,
+                    "w": 12,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "Built but Never Scanned (by pipeline)",
@@ -7896,10 +7896,10 @@
                   },
                   {
                     "type": "grid-item-layout",
-                    "x": 6,
-                    "y": 30,
-                    "w": 6,
-                    "h": 8,
+                    "x": 0,
+                    "y": 58,
+                    "w": 12,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "Policy Errors on Pipeline Runs",
@@ -8069,7 +8069,7 @@
                     "x": 0,
                     "y": 1,
                     "w": 12,
-                    "h": 10,
+                    "h": 12,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "Artifact Traceability Matrix",
@@ -8290,9 +8290,9 @@
                   {
                     "type": "grid-item-layout",
                     "x": 0,
-                    "y": 11,
+                    "y": 13,
                     "w": 12,
-                    "h": 8,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "Artifact Activity Timeline",
@@ -8455,7 +8455,7 @@
                   {
                     "type": "grid-item-layout",
                     "x": 0,
-                    "y": 19,
+                    "y": 23,
                     "w": 12,
                     "h": 7,
                     "widget": {
@@ -8580,9 +8580,9 @@
                   {
                     "type": "grid-item-layout",
                     "x": 0,
-                    "y": 26,
+                    "y": 30,
                     "w": 12,
-                    "h": 8,
+                    "h": 10,
                     "widget": {
                       "type": "table-widget-model",
                       "title": "Commit \u2192 Build \u2192 Artifact",
@@ -8774,7 +8774,7 @@
       }
     ]
   },
-  "schemaVersion": "1.15.0",
+  "schemaVersion": "1.19.0",
   "dashboardFilters": [
     {
       "name": "Organization",
